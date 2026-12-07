@@ -29,11 +29,9 @@ As a citizen of the Netherlands, I have a special focus on European integration.
 | :--- | :--- | :--- | :--- |
 | **Turkish Riviera** | 2025 | Home is where you pitch it. | [📍 Notes](./Journey/turkish-riviera.md) |
 | **Paris** | 2025 | The city of lights and logic. | [📍 Notes](./Journey/paris.md) |
-| **Likya Way** | July 2026 | Solo trekking and nature analysis. | [📍 Notes](./Journey/likya-way.md) |
-| **Cunda** | Summer 2026 | three friends short voyage | [📍 Notes](./Journey/cunda.md) |
+| **Cunda** | 2026 | three friends short voyage | [📍 Notes](./Journey/cunda.md) |
+| **London** | 2026 | first step at UK | [📍 Notes](./Journey/london.md) |
 
-## 💼 Work & Travel (Summer 2026)
-I believe in independence and resilience. From July to September 2026, I will be working in the Netherlands and financing my own journey. This experience is a crucial step in my transition to life in Enschede, directly inspiring my thoughts on social structures and the **"Coni Project."**
 
 ## 📂 What's Inside?
 - **📝 Travel Journals:** Short, analytical essays on landscapes and social dynamics.
